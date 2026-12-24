@@ -3,43 +3,78 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portafolio de Manuel Dolores Cruz: proyectos de ciencia de datos, procesamiento de lenguaje natural y análisis de imágenes médicas.">
-    <title>Manuel Dolores Cruz | Portafolio</title>
+    <meta name="description" data-i18n-content="meta.descripcion" content="Portafolio de Manuel Dolores Cruz: proyectos de ciencia de datos, procesamiento de lenguaje natural y análisis de imágenes médicas.">
+    <title data-i18n="meta.titulo">Manuel Dolores Cruz | Portafolio</title>
+    <link rel="canonical" href="https://mani80624.github.io/">
+    <meta name="theme-color" content="#0c1322">
+    <meta name="color-scheme" content="dark">
+
+    <!-- Vista previa al compartir el enlace (LinkedIn, WhatsApp, etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:url" content="https://mani80624.github.io/">
+    <meta property="og:title" content="Manuel Dolores Cruz | Portafolio">
+    <meta property="og:description" content="Matemático. Ciencia de datos, procesamiento de lenguaje natural y análisis de imágenes médicas.">
+    <meta property="og:image" content="https://mani80624.github.io/Images/proyecto-cancer-mama.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c1322'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='34' font-weight='700' text-anchor='middle' fill='%2378a6ff'%3EM%3C/text%3E%3C/svg%3E">
+    <link rel="preload" href="fonts/Jost/Jost-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
     <link rel="stylesheet" href="CSS/styles.css">
+    <script>document.documentElement.classList.add('js');</script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Manuel Dolores Cruz",
+        "url": "https://mani80624.github.io/",
+        "image": "https://mani80624.github.io/Images/perfil.jpg",
+        "jobTitle": "Matemático, ciencia de datos",
+        "alumniOf": "Universidad Autónoma de Guerrero",
+        "sameAs": [
+            "https://github.com/Mani80624",
+            "https://www.linkedin.com/in/manuel-dolores-cruz-048133307/"
+        ]
+    }
+    </script>
 </head>
 <body>
+    <a class="saltar" href="#contenido" data-i18n="saltar">Saltar al contenido</a>
+
     <header class="nav">
         <div class="contenedor nav-interior">
             <a class="marca" href="#inicio">Manuel Dolores</a>
-            <nav class="nav-enlaces">
-                <a href="#sobre-mi">Sobre mí</a>
-                <a href="#proyectos">Proyectos</a>
-                <a href="#contacto">Contacto</a>
+            <nav class="nav-enlaces" aria-label="Principal" data-i18n-aria="nav.aria">
+                <a href="#sobre-mi" data-i18n="nav.sobre">Sobre mí</a>
+                <a href="#proyectos" data-i18n="nav.proyectos">Proyectos</a>
+                <a href="#contacto" data-i18n="nav.contacto">Contacto</a>
             </nav>
+            <button class="idioma" type="button" id="cambiar-idioma" aria-label="Read in English" lang="en">EN</button>
         </div>
     </header>
 
-    <main>
+    <main id="contenido">
         <section id="inicio" class="hero contenedor">
-            <img class="foto" src="Images/perfil.jpg" alt="Foto de Manuel Dolores Cruz" width="240" height="240">
-            <div class="hero-texto">
-                <p class="saludo">Hola, soy</p>
+            <img class="foto" src="Images/perfil.jpg" alt="Foto de Manuel Dolores Cruz" data-i18n-alt="foto.alt" width="240" height="240" fetchpriority="high">
+            <div class="hero-texto revelar">
+                <p class="saludo" data-i18n="hero.saludo">Hola, soy</p>
                 <h1>Manuel Dolores Cruz</h1>
-                <p class="rol">Matemático · Ciencia de datos y aprendizaje automático</p>
-                <p class="resumen">
+                <p class="rol" data-i18n="hero.rol">Matemático · Ciencia de datos y aprendizaje automático</p>
+                <p class="resumen" data-i18n="hero.resumen">
                     Egresado de la Facultad de Matemáticas de la Universidad Autónoma de Guerrero.
                     Me interesa aplicar estadística, aprendizaje automático y procesamiento de lenguaje natural a problemas de salud.
                 </p>
                 <div class="acciones">
-                    <a class="boton boton-primario" href="https://drive.google.com/file/d/1dPC_6x5rI7H0e1cNec-XYtQ9HkjGvpub/view?usp=sharing" target="_blank" rel="noopener">Ver CV</a>
-                    <a class="boton boton-secundario" href="#proyectos">Ver proyectos</a>
+                    <a class="boton boton-primario" href="https://drive.google.com/file/d/1dPC_6x5rI7H0e1cNec-XYtQ9HkjGvpub/view?usp=sharing" target="_blank" rel="noopener" data-i18n="hero.cv">Ver CV</a>
+                    <a class="boton boton-secundario" href="#proyectos" data-i18n="hero.proyectos">Ver proyectos</a>
                 </div>
             </div>
         </section>
 
-        <section id="sobre-mi" class="seccion contenedor">
-            <h2>Sobre mí</h2>
-            <p class="parrafo">
+        <section id="sobre-mi" class="seccion contenedor revelar">
+            <h2 data-i18n="sobre.titulo">Sobre mí</h2>
+            <p class="parrafo" data-i18n="sobre.texto">
                 Trabajo con Python y R para limpiar, explorar y modelar datos. He participado en proyectos de investigación
                 en la UAGro sobre clasificación de textos y análisis de bases de datos médicas públicas.
             </p>
@@ -51,26 +86,26 @@
                 <li>PyTorch</li>
                 <li>NLTK</li>
                 <li>OpenCV</li>
-                <li>Estadística descriptiva e inferencial</li>
+                <li data-i18n="sobre.estadistica">Estadística descriptiva e inferencial</li>
             </ul>
         </section>
 
         <section id="proyectos" class="seccion contenedor">
-            <h2>Proyectos destacados</h2>
+            <h2 class="revelar" data-i18n="proy.titulo">Proyectos destacados</h2>
             <div class="proyectos">
-                <article class="tarjeta">
+                <article class="tarjeta revelar">
                     <div class="tarjeta-visual visual-neria" aria-hidden="true">
                         <span class="neria-logo">NERIA</span>
                         <div class="niveles">
-                            <span class="nivel bajo">Riesgo bajo</span>
-                            <span class="nivel medio">Riesgo medio</span>
-                            <span class="nivel alto">Riesgo alto</span>
+                            <span class="nivel bajo" data-i18n="neria.bajo">Riesgo bajo</span>
+                            <span class="nivel medio" data-i18n="neria.medio">Riesgo medio</span>
+                            <span class="nivel alto" data-i18n="neria.alto">Riesgo alto</span>
                         </div>
                     </div>
                     <div class="tarjeta-cuerpo">
-                        <p class="etiqueta">Procesamiento de lenguaje natural · Investigación UAGro</p>
+                        <p class="etiqueta" data-i18n="neria.etiqueta">Procesamiento de lenguaje natural · Investigación UAGro</p>
                         <h3>NERIA</h3>
-                        <p>
+                        <p data-i18n="neria.texto">
                             Sistema que clasifica textos en distintos niveles de riesgo suicida, desarrollado en conjunto con
                             compañeros de investigación de la UAGro. Combina el análisis de emociones (léxico NRC y modelo de Plutchik)
                             con modelos de Naive Bayes, SVM, Random Forest y una red neuronal convolucional, e incluye una interfaz gráfica.
@@ -78,18 +113,18 @@
                         <ul class="tecnologias">
                             <li>Python</li><li>scikit-learn</li><li>PyTorch</li><li>NLTK</li><li>Tkinter</li>
                         </ul>
-                        <a class="enlace-repo" href="https://github.com/Mani80624/NPL-sentiment-analysis" target="_blank" rel="noopener">Ver repositorio →</a>
+                        <a class="enlace-repo" href="https://github.com/Mani80624/NPL-sentiment-analysis" target="_blank" rel="noopener"><span data-i18n="repo">Ver repositorio</span> <span aria-hidden="true">→</span></a>
                     </div>
                 </article>
 
-                <article class="tarjeta">
+                <article class="tarjeta revelar">
                     <div class="tarjeta-visual">
-                        <img src="Images/proyecto-cancer-mama.jpg" alt="Mamografía original, umbralizada y con detección de bordes" loading="lazy">
+                        <img src="Images/proyecto-cancer-mama.jpg" alt="Mamografía original, umbralizada y con detección de bordes" data-i18n-alt="cancer.alt" width="1310" height="623" loading="lazy" decoding="async">
                     </div>
                     <div class="tarjeta-cuerpo">
-                        <p class="etiqueta">Ciencia de datos · Imágenes médicas</p>
-                        <h3>Análisis de cáncer de mama</h3>
-                        <p>
+                        <p class="etiqueta" data-i18n="cancer.etiqueta">Ciencia de datos · Imágenes médicas</p>
+                        <h3 data-i18n="cancer.titulo">Análisis de cáncer de mama</h3>
+                        <p data-i18n="cancer.texto">
                             Análisis exploratorio y estadística descriptiva de bases de datos públicas de mamografías
                             (CBIS-DDSM, MIAS y King Abdulaziz University), con preprocesamiento de imágenes DICOM
                             mediante umbralización y detección de bordes.
@@ -97,23 +132,23 @@
                         <ul class="tecnologias">
                             <li>Python</li><li>pandas</li><li>OpenCV</li><li>scikit-learn</li><li>R</li>
                         </ul>
-                        <a class="enlace-repo" href="https://github.com/Mani80624/breastCancer" target="_blank" rel="noopener">Ver repositorio →</a>
+                        <a class="enlace-repo" href="https://github.com/Mani80624/breastCancer" target="_blank" rel="noopener"><span data-i18n="repo">Ver repositorio</span> <span aria-hidden="true">→</span></a>
                     </div>
                 </article>
             </div>
 
-            <div class="mas">
+            <div class="mas revelar">
                 <a href="https://github.com/Mani80624" target="_blank" rel="noopener">
-                    <img src="Images/github.png" alt=""> Más proyectos en GitHub
+                    <img src="Images/github.png" alt=""> <span data-i18n="mas.github">Más proyectos en GitHub</span>
                 </a>
                 <a href="https://matcomp23.blogspot.com/" target="_blank" rel="noopener">
                     <img src="Images/blog.png" alt=""> Blog
                 </a>
                 <a href="https://olivine-chevre-3f5.notion.site/Notas-1ec8537079094c73974dd7c2e0f6a62a?pvs=4" target="_blank" rel="noopener">
-                    <img src="Images/letra-n.png" alt=""> Notas de aprendizaje
+                    <img src="Images/letra-n.png" alt=""> <span data-i18n="mas.notas">Notas de aprendizaje</span>
                 </a>
                 <a href="https://drive.google.com/drive/folders/1yF4wHxUgr1b2cTJaPKPCE47NwOhrZBv8?usp=sharing" target="_blank" rel="noopener">
-                    <img src="Images/merito.png" alt=""> Reconocimientos
+                    <img src="Images/merito.png" alt=""> <span data-i18n="mas.reconocimientos">Reconocimientos</span>
                 </a>
             </div>
         </section>
@@ -122,8 +157,8 @@
     <footer id="contacto" class="pie">
         <div class="contenedor pie-interior">
             <div>
-                <h2>Contacto</h2>
-                <p>¿Te interesa colaborar? Escríbeme por LinkedIn.</p>
+                <h2 data-i18n="contacto.titulo">Contacto</h2>
+                <p data-i18n="contacto.texto">¿Te interesa colaborar? Escríbeme por LinkedIn.</p>
             </div>
             <div class="redes">
                 <a href="https://www.linkedin.com/in/manuel-dolores-cruz-048133307/" target="_blank" rel="noopener" aria-label="LinkedIn">
@@ -136,5 +171,29 @@
         </div>
         <p class="contenedor derechos">© 2026 Manuel Dolores Cruz</p>
     </footer>
+
+    <script src="js/idioma.js"></script>
+    <script>
+        // Aparición suave de las secciones al hacer scroll.
+        // Si el usuario pidió reducir movimiento, o el navegador no soporta
+        // IntersectionObserver, todo se muestra de inmediato.
+        (function () {
+            var elementos = document.querySelectorAll('.revelar');
+            var reducir = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (reducir || !('IntersectionObserver' in window)) {
+                elementos.forEach(function (el) { el.classList.add('visible'); });
+                return;
+            }
+            var observador = new IntersectionObserver(function (entradas) {
+                entradas.forEach(function (entrada) {
+                    if (entrada.isIntersecting) {
+                        entrada.target.classList.add('visible');
+                        observador.unobserve(entrada.target);
+                    }
+                });
+            }, { rootMargin: '0px 0px -8% 0px', threshold: 0.1 });
+            elementos.forEach(function (el) { observador.observe(el); });
+        })();
+    </script>
 </body>
 </html>
